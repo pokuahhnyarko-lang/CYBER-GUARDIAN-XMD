@@ -31,7 +31,7 @@ apt upgrade -y
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/pokuahhnyarko-lang/CYBER-GUARDIAN-XMD/main
+git clone https://github.com/pokuahhnyarko-lang/CYBER-GUARDIAN-XMD.git
 cd CYBER-GUARDIAN-XMD
 ```
 
