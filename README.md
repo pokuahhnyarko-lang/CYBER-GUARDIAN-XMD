@@ -32,7 +32,7 @@ apt upgrade -y
 
 ```bash
 git clone https://github.com/pokuahhnyarko-lang/CYBER-GUARDIAN-XMD/main
-cd Whatsapp-Bot
+cd CYBER-GUARDIAN-XMD
 ```
 
 ### 3. Install Dependencies
